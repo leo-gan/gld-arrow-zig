@@ -1,5 +1,7 @@
 # gld-arrow-zig
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 gld-arrow-zig is an [Apache Arrow](https://arrow.apache.org/docs/format/Columnar.html)
 serializer written in [Zig](https://ziglang.org/) 0.16. The codec and the code
 generator are Zig. They link neither libarrow, liblz4, nor libzstd.
